@@ -4,4 +4,5 @@ version = "0.0.1"
 edition = "2024"
 license = "MIT"
 description = "A Rust UI framework currently under development (placeholder release)."
+repository = "https://github.com/KedoaTwT/arwaui"
 [dependencies]
